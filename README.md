@@ -1,0 +1,2 @@
+# SCSCheck-prototype
+HTMLプロトタイプ
